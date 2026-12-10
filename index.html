@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ha">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hausa Media - Sabbin labarai cikin harshen Hausa.">
+  <title>Hausa Media | Labarai</title>
+  <style>
+    :root{--green:#087a45;--dark:#123126;--muted:#66736c;--bg:#f4f7f5;--white:#fff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#17231d;line-height:1.55}
+    a{color:inherit;text-decoration:none}
+    .top{background:var(--dark);color:#e9f5ee;padding:8px 5%;font-size:13px}
+    header{background:#fff;border-bottom:1px solid #e5ece7}
+    .head{max-width:1100px;margin:auto;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-size:27px;font-weight:800;color:var(--green);letter-spacing:-1px}
+    .brand span{color:var(--dark)}
+    .tagline{font-size:12px;color:var(--muted)}
+    .search{display:flex;gap:7px}
+    .search input{width:min(240px,42vw);padding:11px 12px;border:1px solid #dce5df;border-radius:8px;font-size:14px}
+    .search button,.read{background:var(--green);color:#fff;border:0;border-radius:8px;padding:11px 14px;font-weight:700;cursor:pointer}
+    nav{background:var(--green);color:#fff}
+    .navinner{max-width:1100px;margin:auto;padding:0 20px;display:flex;gap:5px;overflow-x:auto}
+    nav a{padding:13px 14px;white-space:nowrap;font-size:14px;font-weight:700}
+    nav a:hover,nav a.active{background:#056338}
+    main{max-width:1100px;margin:25px auto;padding:0 20px}
+    .breaking{background:#fff;border-left:5px solid #e0a52c;border-radius:8px;padding:12px 15px;margin-bottom:22px;display:flex;gap:12px;align-items:center}
+    .breaking b{color:#b87800;white-space:nowrap}
+    .section-title{font-size:21px;margin:0 0 14px;color:var(--dark)}
+    .hero{display:grid;grid-template-columns:1.6fr 1fr;gap:18px;margin-bottom:28px}
+    .hero-main,.hero-side{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 3px 14px #173d2910}
+    .hero-art{min-height:240px;background:linear-gradient(135deg,#0d5938,#62a77b);display:grid;place-items:center;color:#fff;font-size:58px}
+    .hero-copy{padding:19px}
+    .label{display:inline-block;background:#e7f4ec;color:var(--green);font-size:12px;font-weight:700;padding:4px 9px;border-radius:20px}
+    h1{font-size:27px;line-height:1.2;margin:11px 0}
+    .muted{color:var(--muted);font-size:13px}
+    .hero-side{padding:18px}
+    .side-item{padding:13px 0;border-bottom:1px solid #edf1ee}
+    .side-item:last-child{border:0}
+    .side-item h3{font-size:15px;margin:7px 0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .card{background:#fff;border-radius:11px;overflow:hidden;box-shadow:0 3px 14px #173d2910}
+    .thumb{height:125px;display:grid;place-items:center;font-size:40px;background:linear-gradient(135deg,#dcefe3,#a9d4ba)}
+    .cardbody{padding:14px}
+    .card h3{font-size:17px;line-height:1.3;margin:9px 0}
+    .card p{font-size:13px;color:var(--muted);margin:0 0 12px}
+    .empty{display:none;background:white;padding:24px;border-radius:10px;text-align:center;color:var(--muted)}
+    footer{margin-top:40px;background:var(--dark);color:#e8f2ec;padding:28px 20px;text-align:center}
+    footer strong{font-size:21px;color:#fff}
+    footer p{font-size:13px;color:#c5d8cc}
+    @media(max-width:720px){.head{align-items:flex-start;flex-direction:column}.search{width:100%}.search input{width:100%;flex:1}.hero{grid-template-columns:1fr}.hero-art{min-height:180px}h1{font-size:23px}.cards{grid-template-columns:1fr 1fr}}
+    @media(max-width:430px){.cards{grid-template-columns:1fr}.brand{font-size:25px}.breaking{align-items:flex-start;flex-direction:column;gap:3px}}
+  </style>
+</head>
+<body>
+  <div class="top">Barka da zuwa Hausa Media — Labarai cikin harshen Hausa</div>
+  <header>
+    <div class="head">
+      <div>
+        <div class="brand">HAUSA <span>MEDIA</span></div>
+        <div class="tagline">Gaskiya • Sahihin bayani • Labarai</div>
+      </div>
+      <form class="search" id="searchForm">
+        <input id="searchInput" type="search" placeholder="Nemi labari..." aria-label="Nemi labari">
+        <button type="submit">Bincika</button>
+      </form>
+    </div>
+  </header>
+  <nav>
+    <div class="navinner">
+      <a href="#" class="active" data-category="Duka">Gida</a>
+      <a href="#" data-category="Siyasa">Siyasa</a>
+      <a href="#" data-category="Wasanni">Wasanni</a>
+      <a href="#" data-category="Nishaɗi">Nishaɗi</a>
+      <a href="#" data-category="Duniya">Duniya</a>
+      <a href="#" data-category="Kasuwanci">Kasuwanci</a>
+    </div>
+  </nav>
+
+  <main>
+    <div class="breaking"><b>MUHIMMI:</b><span>Wannan shafin gwaji ne. Za a saka sahihan labarai bayan an haɗa hanyar wallafawa.</span></div>
+
+    <section class="hero">
+      <article class="hero-main">
+        <div class="hero-art" aria-label="Alamar labarai">📰</div>
+        <div class="hero-copy">
+          <span class="label">BABBAN LABARI • MISALI</span>
+          <h1>Barka da zuwa shafin Hausa Media</h1>
+          <p>Wannan shi ne sabon shafin labaran Hausa. Za a riƙa wallafa labarai, rahotanni da muhimman bayanai a nan.</p>
+          <div class="muted">Hausa Media · Shafin gabatarwa</div>
+        </div>
+      </article>
+      <aside class="hero-side">
+        <h2 class="section-title">Manyan sassa</h2>
+        <div class="side-item"><span class="label">Siyasa</span><h3>Labaran siyasa da gwamnati</h3><div class="muted">Rahotanni da bayanai</div></div>
+        <div class="side-item"><span class="label">Wasanni</span><h3>Sabbin labaran wasanni</h3><div class="muted">Kwallon kafa da sauran wasanni</div></div>
+        <div class="side-item"><span class="label">Nishaɗi</span><h3>Masana'antar nishaɗi</h3><div class="muted">Fina-finai da al'adu</div></div>
+      </aside>
+    </section>
+
+    <section>
+      <h2 class="section-title">Sabbin labarai</h2>
+      <div class="cards" id="newsCards">
+        <article class="card" data-category="Siyasa">
+          <div class="thumb">🏛️</div><div class="cardbody"><span class="label">Siyasa</span><h3>Misalin labarin siyasa</h3><p>Wannan rubutu na gwaji ne. A maye gurbinsa da sahihin rahoto kafin wallafawa.</p><div class="muted">Misali kawai</div></div>
+        </article>
+        <article class="card" data-category="Wasanni">
+          <div class="thumb">⚽</div><div class="cardbody"><span class="label">Wasanni</span><h3>Misalin labarin wasanni</h3><p>Wannan rubutu na gwaji ne. A saka cikakken bayani daga sahihin tushe.</p><div class="muted">Misali kawai</div></div>
+        </article>
+        <article class="card" data-category="Nishaɗi">
+          <div class="thumb">🎬</div><div class="cardbody"><span class="label">Nishaɗi</span><h3>Misalin labarin nishaɗi</h3><p>Wannan rubutu na gwaji ne. A maye gurbinsa da labari da aka tabbatar.</p><div class="muted">Misali kawai</div></div>
+        </article>
+        <article class="card" data-category="Duniya">
+          <div class="thumb">🌍</div><div class="cardbody"><span class="label">Duniya</span><h3>Misalin labarin duniya</h3><p>Wannan rubutu na gwaji ne, ba sabon rahoto ba ne.</p><div class="muted">Misali kawai</div></div>
+        </article>
+        <article class="card" data-category="Kasuwanci">
+          <div class="thumb">📈</div><div class="cardbody"><span class="label">Kasuwanci</span><h3>Misalin labarin kasuwanci</h3><p>Za a saka sahihan bayanai da tushe kafin wallafawa.</p><div class="muted">Misali kawai</div></div>
+        </article>
+        <article class="card" data-category="Duniya">
+          <div class="thumb">📢</div><div class="cardbody"><span class="label">Duniya</span><h3>Sanarwa daga Hausa Media</h3><p>Wannan shafi yana cikin ginin farko. Ana iya ƙara labarai daga baya.</p><div class="muted">Shafin gabatarwa</div></div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">Ba a sami labarin da ya dace da bincikenka ba.</div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>HAUSA MEDIA</strong>
+    <p>Labaran Hausa cikin sauƙi da fahimta.</p>
+    <p>© 2026 Hausa Media. Duk haƙƙoƙi a kiyaye.</p>
+  </footer>
+
+  <script>
+    const cards = [...document.querySelectorAll('.card')];
+    const links = [...document.querySelectorAll('nav a[data-category]')];
+    const searchInput = document.getElementById('searchInput');
+    let activeCategory = 'Duka';
+
+    function updateCards() {
+      const term = searchInput.value.trim().toLocaleLowerCase();
+      let shown = 0;
+      cards.forEach(card => {
+        const categoryMatch = activeCategory === 'Duka' || card.dataset.category === activeCategory;
+        const textMatch = card.textContent.toLocaleLowerCase().includes(term);
+        const visible = categoryMatch && textMatch;
+        card.style.display = visible ? '' : 'none';
+        if (visible) shown++;
+      });
+      document.getElementById('emptyState').style.display = shown ? 'none' : 'block';
+    }
+
+    links.forEach(link => link.addEventListener('click', event => {
+      event.preventDefault();
+      activeCategory = link.dataset.category;
+      links.forEach(item => item.classList.toggle('active', item === link));
+      updateCards();
+    }));
+
+    document.getElementById('searchForm').addEventListener('submit', event => {
+      event.preventDefault();
+      updateCards();
+    });
+    searchInput.addEventListener('input', updateCards);
+  </script>
+</body>
+</html>
