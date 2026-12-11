@@ -1,0 +1,29 @@
+HAUSA MEDIA — YADDA ZA KA SAKA LABARI TA WAYA
+
+SAU ƊAYA KAWAI:
+1. A repository hausa-media, maye gurbin tsohon index.html da sabon index.html.
+2. Ɗora labarai.json a babban folder ɗin repository, inda index.html yake.
+3. Danna Commit changes. Jira GitHub Pages ya wallafa sabon shafin.
+
+YADDA ZA KA SAKA SABON LABARI:
+1. Buɗe https://github.com/ibrahimsagir274-source/hausa-media
+2. Danna fayil ɗin labarai.json.
+3. Danna alamar fensir (Edit).
+4. A cikin [ ... ], saka labari a tsarin da ke ƙasa. Idan akwai tsohon labari, saka waƙafi bayan } ɗinsa.
+5. Danna Commit changes. Jira mintuna kaɗan, sannan ka sabunta website.
+
+MISALIN LABARI:
+{
+  "id": "labari-001",
+  "title": "Saka taken labari a nan",
+  "category": "Siyasa",
+  "summary": "Takaitaccen bayanin labarin.",
+  "body": "Cikakken labarin a nan.",
+  "date": "10 Disamba 2026",
+  "image": "",
+  "source": "Sunan kafar labari ko hanyar tushe"
+}
+
+RUKUNAI: Siyasa, Wasanni, Nishaɗi, Duniya, Kasuwanci.
+HOTO: Za ka iya barin image babu komai (""). Ko saka cikakken adireshin hoton intanet a cikin zance.
+KA KIYAYE: Kada ka goge [ ] na farko/ƙarshe; ka saka waƙafi tsakanin labarai. Kada ka saka password ko bayanan sirri. Ka wallafa labaran da ka tabbatar da sahihancinsu, tare da tushe.
